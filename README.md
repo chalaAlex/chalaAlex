@@ -57,7 +57,6 @@ const chala = {
     tools: ["Git", "GitHub", "Postman", "Docker"],
     architecture: [
       "Clean Architecture",
-      "MVVM",
       "REST API Integration"
     ]
   },
