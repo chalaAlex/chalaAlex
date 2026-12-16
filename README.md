@@ -1,11 +1,12 @@
 <div align="center">
 
-  <!-- Main Title -->
-  <h1>
-    <code>Flutter Developer | Mobile Application Developer</code>
-  </h1>
+  <!-- Animated Title -->
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=6C63FF¢er=true&vCenter=true&width=650&height=45&lines=Mobile+Application+Developer+%7C+Flutter+Developer;Flutter+Developer+%7C+Clean+Architecture+%26+BLoC;Full-Stack+Mobile+%26+Web+Developer"
+    alt="Mobile Application Developer | Flutter Developer"
+  />
 
-  <br/>
+  <br/><br/>
 
   <!-- Social Links -->
   <a href="https://myportfolio1807.netlify.app/">
@@ -37,7 +38,6 @@
   <hr/>
 
 </div>
-
 ## 👨‍💻 About Me
 
 <table>
@@ -143,5 +143,32 @@ Building scalable Flutter applications with clean architecture, reliable API int
 
 | | | |
 | :---: | :---: | :---: |
-| ### 🌍 Connecting Ethiopians In USA<br><sub>Community hub for jobs, housing & real-time chat</sub><br><br>![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socket.io&logoColor=white)<br><br>[🔗 Repo / Demo](https://github.com/Versa-Link/mobileApp/tree/main) | ### 🚚 Freight Carrier Connector<br><sub>Bidding, escrow flow & live tracking marketplace</sub><br><br>![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)<br>![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socket.io&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)<br><br>[🔗 Live Demo](#) | ### 🏘️ Residential Management System<br><sub>Property, citizen & rental records with RBAC</sub><br><br>![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)<br>![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)<br><br>[🔗 Live Demo](#) |
-| ### 🤖 Flutter Face Recognition<br><sub>Face detection, auto-cropping & local DB storage</sub><br><br>![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white) ![ML Kit](https://img.shields.io/badge/Google_ML_Kit-4285F4?style=flat&logo=google&logoColor=white)<br><br>[🔗 Live Demo](#) | ### 📦 Easy Logistics App<br><sub>Order management, carrier dispatch & auth</sub><br><br>![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white) ![BLoC](https://img.shields.io/badge/BLoC-02569B?style=flat&logo=flutter&logoColor=white)<br><br>[🔗 Repo / Demo](https://github.com/Yaidevs/easy-logistics-app) | |
+| ### 📦 Teguazh Delivery App<br><sub>Connecting senders with travelers for convenient parcel delivery</sub><br><br>![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)<br>![Gebeta Maps](https://img.shields.io/badge/Gebeta_Maps-4285F4?style=flat&logo=googlemaps&logoColor=white)<br><br>[🔗 Repository](https://github.com/chalaAlex/bemengede) | ### 🌍 Connecting Ethiopians In USA<br><sub>Community hub for jobs, housing & real-time chat</sub><br><br>![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socket.io&logoColor=white)<br><br>[🔗 Repo / Demo](https://github.com/Versa-Link/mobileApp/tree/main) | ### 🚚 Freight Carrier Connector<br><sub>Freight matching platform with bidding and shipment management</sub><br><br>![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)<br>![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socket.io&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)<br><br>[🔗 Repository](https://github.com/chalaAlex/freight_carrier_connector_app) |
+
+## 🛠️ Tech Arsenal
+
+### Core Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=dart,flutter,js,ts,react,nextjs,nodejs,express" alt="Core Stack" />
+</p>
+
+### Databases & Backend
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,firebase,supabase,postgres,mysql" alt="Databases & Backend" />
+</p>
+
+### DevOps & Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,androidstudio,vscode,postman" alt="DevOps & Tools" />
+</p>
+
+
+## 🎓 Education & Certifications
+
+<div align="center">
+
+| 📚 Education | 📜 Certifications |
+| :---: | :---: |
+| **B.Sc. in Information Technology**<br><sub>Jimma University (2022–2026)</sub><br><br>**National Exit Exam**<br><sub>Passed (77%)</sub> | **Internship Completion Certificate**<br><sub>YAI Software Technology PLC (Sep 2025)</sub><br><br>**e-SHE Digital Learning Certificate**<br><sub>Ethiopian Ministry of Education / e-SHE (Nov 2024)</sub> |
+
+</div>
