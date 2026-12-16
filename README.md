@@ -69,7 +69,6 @@ const chala = {
 
   currentlyLearning: [
     "Advanced Flutter",
-    "Backend Development",
     "Software Testing"
   ],
 
